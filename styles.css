@@ -742,6 +742,41 @@ address {
   color: var(--ink-soft);
 }
 
+/* ---------- News (Facebook feed) ---------- */
+.news-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 72px;
+  align-items: center;
+}
+.news-follow {
+  margin-top: 32px;
+}
+.fb-feed {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  max-width: 500px;
+  min-height: 620px;
+  margin-inline: auto;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.fb-feed iframe {
+  display: block;
+  border: 0;
+  max-width: 100%;
+}
+.fb-feed-fallback {
+  align-self: center;
+  padding: 24px;
+  font-weight: 600;
+  color: var(--teal-700);
+  border-bottom: 1px solid currentColor;
+}
+
 /* ---------- FAQ ---------- */
 .faq-grid {
   display: grid;
@@ -923,6 +958,7 @@ address {
   .services-grid,
   .about-grid,
   .faq-grid,
+  .news-grid,
   .partner-inner,
   .contact-grid {
     grid-template-columns: minmax(0, 1fr);
