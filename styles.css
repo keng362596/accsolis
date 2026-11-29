@@ -697,6 +697,33 @@ address {
   font-size: 0.95rem;
 }
 
+/* ---------- Certification (DBD Certified Accounting Practice) ---------- */
+.cert {
+  padding-block: 56px;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+}
+.cert-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 72px;
+  align-items: center;
+}
+.cert-logo {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  margin-inline: auto;
+}
+.cert h2 {
+  font-size: clamp(1.4rem, 2.4vw, 1.75rem);
+  margin-bottom: 14px;
+}
+.cert p {
+  color: var(--ink-soft);
+}
+
 /* ---------- Partner ---------- */
 .partner {
   padding-block: 72px;
@@ -960,6 +987,7 @@ address {
   .faq-grid,
   .news-grid,
   .partner-inner,
+  .cert-inner,
   .contact-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 48px;
