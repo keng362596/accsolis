@@ -388,6 +388,40 @@ address {
   font-size: 0.875rem;
   color: rgba(255, 255, 255, 0.6);
 }
+/* DBD badge in hero: mobile/tablet only (desktop shows the band below the hero) */
+.hero-cert {
+  display: none;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 28px;
+  color: #fff;
+  text-decoration: none;
+}
+.hero-cert-logo {
+  flex: none;
+  display: block;
+  width: 132px;
+  padding: 6px 8px;
+  background: #fff;
+  border-radius: 6px;
+}
+.hero-cert-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.hero-cert-text {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.75);
+}
+.hero-cert-text strong {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--sun);
+}
 .hero-mark {
   position: relative;
   justify-self: end;
@@ -1055,6 +1089,9 @@ address {
   .hero-mark {
     display: none;
   }
+  .hero-cert {
+    display: inline-flex;
+  }
   .hero-figures dl {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1104,6 +1141,18 @@ address {
   }
   .figure dd {
     font-size: 1.4rem;
+  }
+  .hero-grid {
+    padding-block: 32px 56px;
+  }
+  .hero-cert {
+    margin-bottom: 24px;
+  }
+  .hero h1 {
+    margin-bottom: 18px;
+  }
+  .hero-actions {
+    margin-top: 28px;
   }
   .footer-grid {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
