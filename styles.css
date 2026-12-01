@@ -757,6 +757,17 @@ address {
 .cert p {
   color: var(--ink-soft);
 }
+.cert .cert-validity {
+  margin-top: 16px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.cert-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
 
 /* ---------- Partner ---------- */
 .partner {
